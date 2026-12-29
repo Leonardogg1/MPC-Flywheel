@@ -1,0 +1,9 @@
+# CasADi: biblioteca de terceiros (~225 MB). Ver instalação no README
+/casadi/
+
+# Artefatos gerados pelo MATLAB/Simulink
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*

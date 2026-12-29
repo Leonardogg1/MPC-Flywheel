@@ -1,0 +1,4 @@
+*.m   text
+*.md  text
+*.slx binary
+*.mat binary
